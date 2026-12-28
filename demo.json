@@ -1,0 +1,11 @@
+{
+  "address": "0x2bEBcA87B9DA700F7DccB98Cc526392518cc9b7d",
+  "chainId": 61999,
+  "author": "0xe22d4dc6865bd451411479d3a146eafbd87d156b",
+  "reviewer": "0x1ca1256c6b1ac85dfcefef6fe3fa2bae996ec271",
+  "nonce": "fixture-001",
+  "transactions": [
+    "0xe69359ec9180b73a15d90508858d793323b80d7c13865acd54a9fa1db49748e5",
+    "0x5e5f5d949448f502541c8e042eb0be25d0ead6d80d54f92af19cac73f8c01f33"
+  ]
+}

@@ -2,8 +2,8 @@
   "channel": "integer-count",
   "parent": "-",
   "reviewer": "0x1cA1256C6B1ac85dfCeFEf6FE3Fa2bAE996ec271",
-  "before_url": "",
-  "after_url": "",
+  "before_url": "https://raw.githubusercontent.com/klopp78/patchwitness-genlayer/6cb68e321289a497f9afc427aee157d631e8b829/examples/before.py",
+  "after_url": "https://raw.githubusercontent.com/klopp78/patchwitness-genlayer/6cb68e321289a497f9afc427aee157d631e8b829/examples/after.py",
   "before": "def label_count(n):\n    \"\"\"Format an integer count.\"\"\"\n    return f\"count={max(0, n)}\"\n",
   "after": "def label_count(n):\n    \"\"\"Format an integer count; reject negative values.\"\"\"\n    if n < 0:\n        raise ValueError(\"count must be nonnegative\")\n    return f\"count={n}\"\n",
   "criteria": [
